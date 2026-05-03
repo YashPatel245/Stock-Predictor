@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+.venv/
+venv/
+
+# Generated plots (regenerate with --plot)
+chart.png
+multi_chart.png
+stock_predictor_chart.png
+*_chart.png
+
+dist/
